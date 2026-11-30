@@ -23,9 +23,9 @@ public class DigitSum {
     public static int digitSum(int n) {
         int sum = 0;
         if(n<0) n*=-1;
-        while(n%10!=0){
-            int remainder = n % 10;
-            sum += remainder;
+        while(n !=0){
+            int remainder = Math.abs(n%10);
+            sum +=remainder;
             n/=10;
         }
         return sum;
