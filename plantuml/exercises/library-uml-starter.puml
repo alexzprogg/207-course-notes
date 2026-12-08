@@ -56,8 +56,8 @@ class Hold{
 }
 Item <|-- BorrowableItem
 Item <|-- ReferenceOnlyItem
-Hold --> "1" Member
-Hold --> "1" BorrowableItem
+Hold -- Member
+Hold -- BorrowableItem
 Library --> "*" Member : registered members
 Library o--> "*" Item : catalogue
 Librarian --> Library
